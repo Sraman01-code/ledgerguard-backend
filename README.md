@@ -252,10 +252,3 @@ docs/screenshots/
 3. `FinancialRecordsModule` provides CRUD plus filters by type, category, and date range.
 4. `DashboardModule` exposes read-only derived views for totals, trends, and recent activity.
 5. Shared guards enforce JWT auth and role checks across all protected routes.
-
-## How To Explain This In Interview
-
-- "I kept the design modular but small: auth, users, financial records, and dashboard."
-- "RBAC is enforced with JWT auth plus a roles guard, and I re-check the user in the database so deactivation takes effect immediately."
-- "Financial records are the source of truth, and dashboard endpoints are derived from those records rather than storing duplicate aggregates."
-- "I optimized for correctness and maintainability over extra features, since this is an internship backend assignment rather than a production fintech system."
