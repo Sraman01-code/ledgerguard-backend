@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+.env
+prisma/dev.db
+*.log
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
